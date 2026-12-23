@@ -16,13 +16,7 @@ I build Windows, Android and Telegram apps, mostly in Rust. They change how Disc
 
 ## Sound
 
-<img src="assets/fun/music.webp" align="right" width="150" alt="Bocchi in headphones, bent over a laptop at night">
-
-> Just one more listen to check that the click sounds right.
->
-> *Me, 3 a.m., the same click*
-
-<br clear="all">
+<p align="center"><img src="assets/fun/music.webp" width="240" alt="Bocchi in headphones, bent over a laptop at night"></p>
 
 <table>
 <tr>
@@ -43,13 +37,7 @@ I build Windows, Android and Telegram apps, mostly in Rust. They change how Disc
 
 ## Games
 
-<img src="assets/fun/gaming.webp" align="right" width="240" alt="Anime girl leaning into the screen with a gamepad">
-
-> I am not playing, I am testing the controller support.
->
-> *Also me, third hour of testing*
-
-<br clear="all">
+<p align="center"><img src="assets/fun/gaming.webp" width="360" alt="Anime girl leaning into the screen with a gamepad"></p>
 
 <a href="https://github.com/BrainMcLore/teamsync"><img src="assets/projects/teamsync.webp" width="100%" alt="TeamSync map library and a tactic drawn on Mirage"></a>
 
@@ -90,9 +78,9 @@ A shared CS2 playbook. Draw tactics on the maps, give each player a practice tas
 </tr>
 </table>
 
-<a href="https://github.com/BrainMcLore/deep-freeze-launcher-qt"><img src="assets/projects/deep-freeze.webp" width="100%" alt="Aurora over snowy mountains, the artwork of Deep Freeze Launcher"></a>
+<a href="https://github.com/BrainMcLore/deep-freeze-launcher-qt"><img src="assets/projects/deep-freeze.webp" width="100%" alt="The Deep Freeze kitten, a pixel cat with turquoise eyes, in front of mountains and an aurora"></a>
 
-### Deep Freeze Launcher
+### <img src="assets/projects/deep-freeze-icon.png" height="28" align="top" alt=""> Deep Freeze Launcher
 
 A Minecraft Java launcher based on Prism Launcher, with its own aurora theme. Keeps Vanilla and Fabric instances apart, imports your packs and installs without administrator rights.
 
