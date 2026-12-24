@@ -4,7 +4,7 @@
 
 <img src="assets/fun/coding.webp" align="right" width="300" alt="Anime girl typing at full speed to print Hello World">
 
-I build Windows, Android and Telegram apps, mostly in Rust. They change how Discord sounds, send audio to two pairs of headphones, plan a CS2 round or keep a wishlist for two.
+I build Windows, Android and Telegram apps, mostly in Rust. They change how Discord sounds, send audio to a phone or two pairs of headphones, plan a CS2 round or keep a wishlist for two.
 
 <img src="assets/icons/rust.svg" height="36" alt="Rust" title="Rust"> <img src="assets/icons/cpp.svg" height="36" alt="C++" title="C++"> <img src="assets/icons/qt.svg" height="36" alt="Qt" title="Qt"> <img src="assets/icons/flutter.svg" height="36" alt="Flutter" title="Flutter"> <img src="assets/icons/py.svg" height="36" alt="Python" title="Python"> <img src="assets/icons/wasm.svg" height="36" alt="WebAssembly" title="WebAssembly"> <img src="assets/icons/cloudflare.svg" height="36" alt="Cloudflare" title="Cloudflare">
 
@@ -34,6 +34,14 @@ I build Windows, Android and Telegram apps, mostly in Rust. They change how Disc
 </td>
 </tr>
 </table>
+
+<a href="https://github.com/BrainMcLore/sound-to-phone"><img src="assets/projects/sound-to-phone.webp" width="100%" alt="Sound to Phone: the PC window with a QR code, and the phone page playing the PC's sound"></a>
+
+### Sound to Phone
+
+Plays the computer's sound on a phone over Wi-Fi, USB or Bluetooth tethering. Point the phone camera at the code and tap Listen: it opens in the browser, so there is nothing to install. The PC can stay muted, and the program updates itself.
+
+[**Download**](https://github.com/BrainMcLore/sound-to-phone/releases/latest) · [Source](https://github.com/BrainMcLore/sound-to-phone)<br><img src="assets/icons/windows.svg" height="28" alt="Windows" title="Windows"> <img src="assets/icons/rust.svg" height="28" alt="Rust" title="Rust"> <img src="assets/icons/js.svg" height="28" alt="JavaScript" title="JavaScript">
 
 ## Games
 
