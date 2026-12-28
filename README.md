@@ -1,18 +1,35 @@
-<img src="assets/projects/header.webp" width="100%" alt="TabPilot, SoundSpace, Dual Headphones, Sound to Phone, Telegram Wishlist, PetCareApp, TeamSync, Trilogy Classic, Riot Profiles and Car Spawner on one desktop, with Deep Freeze and DualShock Native artwork">
+<a href="https://github.com/Windy-corp/nosebook"><img src="assets/projects/header-nosebook.webp" width="100%" alt="Nosebook, a pet journal, in front of the windows of SoundSpace, Dual Headphones, Sound to Phone, TabPilot, Telegram Wishlist, TeamSync, Trilogy Classic, Riot Profiles, Car Spawner, DualShock Native and Deep Freeze"></a>
 
 # Volodymyr Alieksieiev, Fllopa
 
+My main project is [Nosebook](https://github.com/Windy-corp/nosebook), a pet journal for Android and iPhone.
+
 <img src="assets/fun/coding.webp" align="right" width="300" alt="Anime girl typing at full speed to print Hello World">
 
-I build Windows, Android and Telegram apps, mostly in Rust. They change how Discord sounds, send audio to a phone or two pairs of headphones, plan a CS2 round or keep a wishlist for two.
+I also build Windows, Android and Telegram apps, mostly in Rust. They change how Discord sounds, send audio to a phone or two pairs of headphones, plan a CS2 round or keep a wishlist for two.
 
 <img src="assets/icons/rust.svg" height="36" alt="Rust" title="Rust"> <img src="assets/icons/cpp.svg" height="36" alt="C++" title="C++"> <img src="assets/icons/qt.svg" height="36" alt="Qt" title="Qt"> <img src="assets/icons/flutter.svg" height="36" alt="Flutter" title="Flutter"> <img src="assets/icons/py.svg" height="36" alt="Python" title="Python"> <img src="assets/icons/wasm.svg" height="36" alt="WebAssembly" title="WebAssembly"> <img src="assets/icons/cloudflare.svg" height="36" alt="Cloudflare" title="Cloudflare">
 
 <a href="https://t.me/Noname_crack"><img src="https://img.shields.io/badge/Telegram-Noname__crack-26A5E4?style=flat-square&logo=telegram&logoColor=white" height="28" alt="Telegram: Noname_crack"></a> <img src="https://img.shields.io/badge/Discord-fllopa-5865F2?style=flat-square&logo=discord&logoColor=white" height="28" alt="Discord: fllopa">
 
-[Sound](#sound) · [Games](#games) · [Everyday](#everyday) · [How they are built](#how-they-are-built)
+[Nosebook](#nosebook) · [Sound](#sound) · [Games](#games) · [Everyday](#everyday) · [How they are built](#how-they-are-built)
 
 <br clear="all">
+
+## Nosebook
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/nosebook-narrow-dark.webp">
+  <source media="(max-width: 600px)" srcset="assets/projects/nosebook-narrow-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/nosebook-dark.webp">
+  <img src="assets/projects/nosebook-light.webp" width="100%" alt="Three screens of Nosebook: the health timeline, the calendar of a month and the emergency card">
+</picture>
+
+Health, food, walks, reminders and papers of one pet or two, kept on your phone. It opens without an account and without a connection, has no advertising and speaks 47 languages. I make it under the name Windy corp.
+
+Nosebook is not released yet. It is coming to Google Play and the App Store.
+
+[**Website**](https://nosebook.app) · [About the app](https://github.com/Windy-corp/nosebook) · [Suggest an idea](https://github.com/Windy-corp/nosebook/issues/new?template=idea.yml)<br><img src="assets/icons/androidstudio.svg" height="28" alt="Android" title="Android"> <img src="assets/icons/rust.svg" height="28" alt="Rust" title="Rust"> <img src="assets/icons/sqlite.svg" height="28" alt="SQLite" title="SQLite">
 
 ## Sound
 
