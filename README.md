@@ -1,4 +1,4 @@
-<img src="assets/projects/header.webp" width="100%" alt="Windows of my apps on one desktop: Trilogy Classic, Dual Headphones, SoundSpace, TeamSync and Telegram Wishlist">
+<img src="assets/projects/header.webp" width="100%" alt="TabPilot, SoundSpace, Dual Headphones, Sound to Phone, Telegram Wishlist, PetCareApp, TeamSync, Trilogy Classic, Riot Profiles and Car Spawner on one desktop, with Deep Freeze and DualShock Native artwork">
 
 # Volodymyr Alieksieiev, Fllopa
 
@@ -95,6 +95,18 @@ A Minecraft Java launcher based on Prism Launcher, with its own aurora theme. Ke
 [**Download**](https://github.com/BrainMcLore/deep-freeze-launcher-qt/releases/latest) · [Website](https://brainmclore.github.io/deep-freeze-launcher-qt/) · [Source](https://github.com/BrainMcLore/deep-freeze-launcher-qt) · [Pack installer source](https://github.com/BrainMcLore/deep-freeze-setup)<br><img src="assets/icons/windows.svg" height="28" alt="Windows" title="Windows"> <img src="assets/icons/cpp.svg" height="28" alt="C++" title="C++"> <img src="assets/icons/qt.svg" height="28" alt="Qt" title="Qt">
 
 ## Everyday
+
+<a href="https://github.com/BrainMcLore/tabpilot"><img src="assets/projects/tabpilot.png" align="right" width="164" alt="TabPilot phone remote with playback, volume, quality and audio controls"></a>
+
+### TabPilot
+
+Open a link from your phone in Brave or Chrome on your Windows PC. Scan the QR code over Wi-Fi and your phone becomes the remote. No mobile app needed.
+
+Pause a film, change the volume, go full screen or switch quality and audio tracks. If a player hides a setting, zoom in on the tab preview and tap it directly.
+
+[**Download**](https://github.com/BrainMcLore/tabpilot/releases/latest) · [Source](https://github.com/BrainMcLore/tabpilot)<br><img src="assets/icons/windows.svg" height="28" alt="Windows" title="Windows"> <img src="assets/icons/rust.svg" height="28" alt="Rust" title="Rust"> <img src="assets/icons/js.svg" height="28" alt="JavaScript" title="JavaScript">
+
+<br clear="all">
 
 <table>
 <tr>
